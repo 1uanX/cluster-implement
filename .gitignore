@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+artifacts/datasets/
+output/page_images/
